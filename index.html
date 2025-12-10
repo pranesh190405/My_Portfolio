@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio Website</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css" />
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" />
+
+</head>
+
+<body>
+    <header class="header">
+        <a href="#home" class="logo">
+            Pranesh <span>Murali</span>
+        </a>
+        <i class="bx bx-menu" id="menu-icon"></i>
+        <nav class="navbar">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+        <button class="gradient-btn">Contact Me</button>
+        <a href="Pranesh_Resume.pdf" class="secondary-btn" target="_blank" download>
+                Download Resume
+        </a>
+    </header>
+
+    <section class="home" id="home">
+  <div class="home-content">
+      <h1>Hey, It's <span>Pranesh</span></h1>
+      <h3>I'm a <span class="role-text"></span></h3>
+      <p>
+          I enjoy building practical systems, exploring data, and
+          combining software engineering with problem solving to
+          create meaningful solutions.
+      </p>
+      <div class="social-icons">
+          <a href="https://github.com/pranesh190405" target="_blank" aria-label="GitHub">
+              <i class="bx bxl-github"></i>
+          </a>
+          <a href="https://www.linkedin.com/in/m-pranesh-19apr0405" target="_blank" aria-label="LinkedIn">
+              <i class="bx bxl-linkedin-square"></i>
+          </a>
+          <a href="https://www.instagram.com/aadi_r005/" target="_blank" aria-label="Instagram">
+              <i class="bx bxl-instagram-alt"></i>
+          </a>
+          <a href="https://leetcode.com/u/PRANESH_1904/" target="_blank" aria-label="LeetCode">
+              <i class="bx bx-code-alt"></i>
+          </a>
+      </div>
+      <div class="btn-group">
+          <a href="#projects" class="btn">View Projects</a>
+      </div>
+  </div>
+  <div class="home-image">
+      <img src="image.jpg" alt="Profile picture of Pranesh">
+  </div>
+</section>
+
+
+    <section class="about" id="about">
+        <div class="about-img">
+            <img src="image.jpg" alt="Pranesh - About section image">
+        </div>
+        <div class="about-content">
+      <h2>About <span>Me</span></h2>
+      <p>
+          I’m a tech enthusiast with a strong interest in data structures, algorithms,
+          and full-stack development. Beyond code, I love travelling to new places,
+          exploring different cultures, and constantly working on myself – staying fit,
+          swimming, running, and pushing my limits. I’m also a bike enthusiast who enjoys
+          building things, going on long rides, and finding new roads to clear my mind and
+          spark new ideas.
+      </p>
+      <a href="#projects" class="btn">Explore My Work</a>
+  </div>
+    </section>
+
+
+    <section class="services" id="skills">
+        <h2 class="heading">Skills</h2>
+        <div class="services-container">
+            <div class="services-box">
+                <div class="services-info">
+                    <i class="bx bxl-python"></i>
+                    <h4>Python</h4>
+                    <p>Primary language for scripting, data analysis, and backend logic.</p>
+                </div>
+            </div>
+
+            <div class="services-box">
+                <div class="services-info">
+                    <i class="bx bxl-java"></i>
+                    <h4>Java</h4>
+                    <p>Strong OOP foundation for DSA, backend systems, and academic work.</p>
+                </div>
+            </div>
+
+            <div class="services-box">
+                <div class="services-info">
+                    <i class="bx bx-code-alt"></i>
+                    <h4>C</h4>
+                    <p>Low-level programming, memory management, and embedded systems.</p>
+                </div>
+            </div>
+            <div class="services-box">
+                <div class="services-info">
+                    <i class="bx bxs-data"></i>
+                    <h4>MySQL</h4>
+                    <p>Relational database design, querying, and schema modeling.</p>
+                </div>
+            </div>
+
+            <div class="services-box">
+                <div class="services-info">
+                    <i class="bx bxl-mongodb"></i>
+                    <h4>MongoDB</h4>
+                    <p>Document-based NoSQL databases for flexible data storage.</p>
+                </div>
+            </div>
+
+            <div class="services-box">
+                <div class="services-info">
+                    <i class="bx bxl-postgresql"></i>
+                    <h4>PostgreSQL</h4>
+                    <p>Advanced SQL, indexing, and performant relational data handling.</p>
+                </div>
+            </div>
+            <div class="services-box">
+                <div class="services-info">
+                    <i class="bx bxl-react"></i>
+                    <h4>React</h4>
+                    <p>Component-based UI development and SPA architecture.</p>
+                </div>
+            </div>
+
+            <div class="services-box">
+                <div class="services-info">
+                    <i class="bx bx-code-curly"></i>
+                    <h4>Express.js</h4>
+                    <p>Lightweight backend services and RESTful APIs.</p>
+                </div>
+            </div>
+
+            <div class="services-box">
+                <div class="services-info">
+                    <i class="bx bxl-nodejs"></i>
+                    <h4>Node.js</h4>
+                    <p>Server-side JavaScript and scalable backend applications.</p>
+                </div>
+            </div>
+            <div class="services-box">
+                <div class="services-info">
+                    <i class="bx bx-brain"></i>
+                    <h4>Haskell</h4>
+                    <p>Functional programming concepts and pure function design.</p>
+                </div>
+            </div>
+
+            <div class="services-box">
+                <div class="services-info">
+                    <i class="bx bx-layer"></i>
+                    <h4>OOP</h4>
+                    <p>Object-oriented design, abstraction, inheritance, and polymorphism.</p>
+                </div>
+            </div>
+
+            <div class="services-box">
+                <div class="services-info">
+                    <i class="bx bx-git-branch"></i>
+                    <h4>DSA</h4>
+                    <p>Data structures and algorithms for efficient problem solving.</p>
+                </div>
+            </div>
+
+            <div class="services-box">
+                <div class="services-info">
+                    <i class="bx bx-analyse"></i>
+                    <h4>DAA</h4>
+                    <p>Algorithm design, complexity analysis, and optimization techniques.</p>
+                </div>
+            </div>
+            <div class="services-box">
+                <div class="services-info">
+                    <i class="bx bxl-vercel"></i>
+                    <h4>Vercel</h4>
+                    <p>Deployment of frontend and full-stack applications.</p>
+                </div>
+            </div>
+
+            <div class="services-box">
+                <div class="services-info">
+                    <i class="bx bxl-git"></i>
+                    <h4>Git</h4>
+                    <p>Version control, branching, and collaborative development.</p>
+                </div>
+            </div>
+
+            <div class="services-box">
+                <div class="services-info">
+                    <i class="bx bxl-github"></i>
+                    <h4>GitHub</h4>
+                    <p>Project hosting, issue tracking, and open-source collaboration.</p>
+                </div>
+            </div>
+            <div class="services-box">
+                <div class="services-info">
+                    <i class="bx bx-brain"></i>
+                    <h4>PyTorch</h4>
+                    <p>Deep learning experimentation and model building.</p>
+                </div>
+            </div>
+
+            <div class="services-box">
+                <div class="services-info">
+                    <i class="bx bx-brain"></i>
+                    <h4>TensorFlow</h4>
+                    <p>Neural network modeling and scalable ML workflows.</p>
+                </div>
+            </div>
+
+            <div class="services-box">
+                <div class="services-info">
+                    <i class="bx bx-line-chart"></i>
+                    <h4>scikit-learn</h4>
+                    <p>Classical ML algorithms for classification and regression.</p>
+                </div>
+            </div>
+            <div class="services-box">
+                <div class="services-info">
+                    <i class="bx bx-data"></i>
+                    <h4>NumPy</h4>
+                    <p>Numerical computing and optimized matrix operations.</p>
+                </div>
+            </div>
+
+            <div class="services-box">
+                <div class="services-info">
+                    <i class="bx bx-grid-alt"></i>
+                    <h4>Pandas</h4>
+                    <p>Data wrangling, cleaning, and tabular data manipulation.</p>
+                </div>
+            </div>
+
+            <div class="services-box">
+                <div class="services-info">
+                    <i class="bx bx-bar-chart-alt-2"></i>
+                    <h4>Matplotlib</h4>
+                    <p>Custom plots and visualizations for analysis.</p>
+                </div>
+            </div>
+
+            <div class="services-box">
+                <div class="services-info">
+                    <i class="bx bx-bar-chart-square"></i>
+                    <h4>Seaborn</h4>
+                    <p>Statistical data visualization on top of Matplotlib.</p>
+                </div>
+            </div>
+
+            <div class="services-box">
+                <div class="services-info">
+                    <i class="bx bxs-dashboard"></i>
+                    <h4>Tableau</h4>
+                    <p>Interactive dashboards and visual analytics.</p>
+                </div>
+            </div>
+
+            <div class="services-box">
+                <div class="services-info">
+                    <i class="bx bx-pie-chart-alt-2"></i>
+                    <h4>Power BI</h4>
+                    <p>Business intelligence reporting and KPI dashboards.</p>
+                </div>
+            </div>
+            <div class="services-box">
+                <div class="services-info">
+                    <i class="bx bx-analyse"></i>
+                    <h4>Data Science</h4>
+                    <p>End-to-end workflow from data collection to insights and decision-making.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="projects" id="projects">
+        <h2 class="heading">Projects</h2>
+        <div class="project-box">
+            <div class="project-card">
+                <img src="cycle_kit.png" alt="Mini Cycle Essential Kit project preview">
+                <h3>Mini Cycle Essential Kit</h3>
+                <p>
+                    Developed a smart Mini Cycle Essential Kit using STM32F401, integrating theft detection,
+                    accident detection, GPS tracking, lighting automation, and real-time parameter display.
+                    Configured USART, I2C, ADC, and interrupt-driven UART for efficient communication with
+                    GPS, MPU6050, LDR, LCD, and GSM modules.
+                </p>
+                <a href="#" class="btn project-btn" target="_blank">View on GitHub</a>
+            </div>
+
+            <div class="project-card">
+                <img src="patternX.png" alt="PatternX project preview">
+                <h3>PatternX</h3>
+                <p>
+                    Built three applications showcasing string matching algorithms: an Earthquake Detection System
+                    using KMP, a Stock Prediction helper using Rabin–Karp, and a Plagiarism Detection System using
+                    Boyer–Moore. Demonstrated how classical algorithms can solve practical, domain-specific problems
+                    in Python.
+                </p>
+                <a href="#" class="btn project-btn" target="_blank">View on GitHub</a>
+            </div>
+
+            <div class="project-card">
+                <img src="PathPilot.png" alt="PathPilot project preview">
+                <h3>PathPilot</h3>
+                <p>
+                    Designed a DSA-based ride-handling system in Python covering ride requests, matching riders
+                    to drivers, route optimization, and payment logic. Implemented core components using graphs,
+                    hash maps, heaps, linked lists, and algorithms like A* for efficient pathfinding.
+                </p>
+                <a href="#" class="btn project-btn" target="_blank">View on GitHub</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="contact" id="contact">
+        <h2 class="heading">Contact <span>Me</span></h2>
+        <form action="#">
+            <div class="input-group">
+                <div class="input-box">
+                    <input type="text" id="full-name" placeholder="Full Name" required>
+                    <input type="email" id="email" placeholder="Email" required>
+                </div>
+                <div class="input-box">
+                    <input type="tel" id="phone" placeholder="Phone Number">
+                    <input type="text" id="subject" placeholder="Subject">
+                </div>
+            </div>
+
+            <div class="input-group-2">
+                <textarea id="message" placeholder="Your Message" cols="30" rows="10" required></textarea>
+                <input type="submit" value="Send Message" class="btn">
+            </div>
+        </form>
+    </section>
+
+    <footer class="footer">
+        <div class="social-icons">
+            <a href="https://github.com/pranesh190405" target="_blank" aria-label="GitHub">
+                <i class="bx bxl-github"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/m-pranesh-19apr0405" target="_blank" aria-label="LinkedIn">
+                <i class="bx bxl-linkedin-square"></i>
+            </a>
+            <a href="https://www.instagram.com/aadi_r005/" target="_blank" aria-label="Instagram">
+                <i class="bx bxl-instagram-alt"></i>
+            </a>
+            <a href="https://leetcode.com/u/PRANESH_1904/" target="_blank" aria-label="LeetCode">
+                <i class="bx bx-code-alt"></i>
+            </a>
+        </div>
+        <ul class="list">
+            <li>
+                <a href="#">FAQ's</a>
+            </li>
+            <li>
+                <a href="#skills">Skills</a>
+            </li>
+            <li>
+                <a href="#about">About Me</a>
+            </li>
+            <li>
+                <a href="#projects">Projects</a>
+            </li>
+            <li>
+                <a href="#contact">Contact</a>
+            </li>
+        </ul>
+        <p class="copyright">
+            © 2025 M Pranesh | All Rights Reserved
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
