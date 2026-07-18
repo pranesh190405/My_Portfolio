@@ -1,3 +1,13 @@
+// Header scroll effect
+const header = document.querySelector('.header');
+window.addEventListener('scroll', () => {
+    if (window.scrollY > 50) {
+        header.classList.add('scrolled');
+    } else {
+        header.classList.remove('scrolled');
+    }
+});
+
 // Mobile menu toggle
 let menuIcon = document.querySelector('#menu-icon');
 let navbar = document.querySelector('.navbar');
@@ -9,23 +19,35 @@ if (menuIcon && navbar) {
   };
 }
 
-// Header "Contact Me" button -> open Gmail compose with your email
-const contactBtn = document.querySelector('.gradient-btn');
+// Close menu when clicking a link
+document.querySelectorAll('.navbar a').forEach(link => {
+    link.addEventListener('click', () => {
+        menuIcon.classList.remove('bx-x');
+        navbar.classList.remove('active');
+    });
+});
 
-if (contactBtn) {
-  contactBtn.addEventListener('click', () => {
-    const email = 'praneshcollege1904@gmail.com';
-    const subject = encodeURIComponent('Portfolio Contact');
-    const body = encodeURIComponent(
-      'Hi Pranesh,\n\nI saw your portfolio and would like to connect.\n\nThanks,\n'
-    );
+// Intersection Observer for scroll animations
+const observerOptions = {
+    threshold: 0.1,
+    rootMargin: "0px 0px -50px 0px"
+};
 
-    const gmailUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=${email}&su=${subject}&body=${body}`;
-    window.open(gmailUrl, '_blank');
-  });
-}
+const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add('show');
+            observer.unobserve(entry.target); // Run once
+        }
+    });
+}, observerOptions);
 
-// Contact form -> opens default mail client with pre-filled data (JS only, no backend)
+document.querySelectorAll('.fade-up, .fade-in').forEach(el => {
+    observer.observe(el);
+});
+
+
+// Contact form submission via mailto
 const contactForm = document.querySelector('.contact form');
 
 if (contactForm) {
@@ -51,50 +73,42 @@ if (contactForm) {
   });
 }
 
-// ===============================
-// Typing / Gliding role changer
-// ===============================
+// Typing animation
 document.addEventListener('DOMContentLoaded', () => {
   const roleSpan = document.querySelector('.role-text');
   if (!roleSpan) return;
 
-const roles = [
-  "Software Developer",
-  "Full-Stack Developer",
-  "Data Science Practitioner",
-  "Tech Explorer",
-  "Problem Solver",
-  "Long-Ride Enthusiast",
-  "Fitness Freak"
-];
+  const roles = [
+    "Software Developer",
+    "Full-Stack Engineer",
+    "Next.js Enthusiast",
+    "Problem Solver",
+    "AI-Integrations Explorer"
+  ];
 
   let roleIndex = 0;
   let charIndex = 0;
   let isDeleting = false;
-  const typingSpeed = 100;     // typing delay per character
-  const deletingSpeed = 60;    // deleting delay per character
-  const displayDelay = 1300;   // pause after word is complete
+  const typingSpeed = 100;     
+  const deletingSpeed = 60;    
+  const displayDelay = 1500;   
 
   function type() {
     const currentRole = roles[roleIndex];
 
     if (!isDeleting) {
-      // typing forward
       roleSpan.textContent = currentRole.substring(0, charIndex + 1);
       charIndex++;
 
       if (charIndex === currentRole.length) {
-        // full word typed
         setTimeout(() => {
           isDeleting = true;
           type();
         }, displayDelay);
         return;
       }
-
       setTimeout(type, typingSpeed);
     } else {
-      // deleting
       roleSpan.textContent = currentRole.substring(0, charIndex - 1);
       charIndex--;
 
@@ -102,7 +116,6 @@ const roles = [
         isDeleting = false;
         roleIndex = (roleIndex + 1) % roles.length;
       }
-
       setTimeout(type, deletingSpeed);
     }
   }
