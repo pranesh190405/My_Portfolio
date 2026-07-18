@@ -154,18 +154,20 @@ export default function Hero() {
         </motion.div>
       </motion.div>
 
-      {/* Profile Image */}
+      {/* Profile Image — gradient border + pulsing glow + float */}
       <div className="hero-image-wrap">
-        <motion.div
-          className="hero-img-ring"
-          initial={{ opacity: 0, scale: 0.7 }}
-          animate={{ opacity: 1, scale: 1 }}
-          transition={{ duration: 0.9, delay: 0.5, ease: 'easeOut' }}
-        >
-          <div className="hero-img-inner">
-            <img src="/image.jpg" alt="Pranesh" />
-          </div>
-        </motion.div>
+        <div className="hero-image-float">
+          <motion.div
+            className="hero-img-ring"
+            initial={{ opacity: 0, scale: 0.75 }}
+            animate={{ opacity: 1, scale: 1 }}
+            transition={{ duration: 0.9, delay: 0.5, ease: 'easeOut' }}
+          >
+            <div className="hero-img-inner">
+              <img src="/image.jpg" alt="Pranesh" />
+            </div>
+          </motion.div>
+        </div>
       </div>
 
       {/* Scroll hint */}
