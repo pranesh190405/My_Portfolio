@@ -14,15 +14,8 @@ const item = {
   show:   { opacity: 1, y: 0, transition: { duration: 0.7, ease: [0.25, 0.46, 0.45, 0.94] } },
 };
 
-/* Floating tech badges that orbit the photo */
-const BADGES = [
-  { label: 'React.js',  icon: '⚛️',  pos: 'badge-tr', color: '#61dafb' },
-  { label: 'Node.js',   icon: '🟢',  pos: 'badge-r',  color: '#68a063' },
-  { label: 'Next.js',   icon: '▲',   pos: 'badge-br', color: '#ffffff' },
-  { label: 'MongoDB',   icon: '🍃',  pos: 'badge-bl', color: '#47a248' },
-  { label: 'Python',    icon: '🐍',  pos: 'badge-l',  color: '#3776ab' },
-  { label: 'DSA',       icon: '⚡',  pos: 'badge-tl', color: '#f59e0b' },
-];
+
+
 
 const SOCIALS = [
   { icon: <FiGithub />,   href: personalInfo.github,                  label: 'GitHub' },
@@ -156,20 +149,6 @@ export default function Hero() {
           <img src="/image.jpg" alt="M Pranesh" />
         </motion.div>
 
-        {/* Floating tech badges */}
-        {BADGES.map((badge, i) => (
-          <motion.div
-            key={badge.label}
-            className={`hero-badge ${badge.pos}`}
-            style={{ '--badge-color': badge.color }}
-            initial={{ opacity: 0, scale: 0 }}
-            animate={{ opacity: 1, scale: 1 }}
-            transition={{ delay: 1.0 + i * 0.12, type: 'spring', stiffness: 260, damping: 20 }}
-          >
-            <span className="badge-icon">{badge.icon}</span>
-            <span>{badge.label}</span>
-          </motion.div>
-        ))}
       </div>
 
       {/* Scroll cue */}
