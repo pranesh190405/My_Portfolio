@@ -25,7 +25,7 @@ export const personalInfo = {
     { value: "3+", label: "Major Projects" },
     { value: "25+", label: "Technologies" },
     { value: "8.47", label: "CGPA" },
-    { value: "2", label: "Hackathon Awards" },
+
   ],
 };
 
