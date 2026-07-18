@@ -5,10 +5,10 @@ import {
   SiReact, SiNextdotjs, SiTailwindcss, SiHtml5,
   SiNodedotjs, SiExpress, SiDjango, SiPostman,
   SiMongodb, SiPostgresql,
-  SiNumpy, SiPandas, SiTableau, SiPowerbi, SiScikitlearn,
-  SiGit, SiGithub, SiVercel, SiVisualstudiocode,
+  SiNumpy, SiPandas, SiScikitlearn,
+  SiGit, SiGithub, SiVercel,
 } from 'react-icons/si';
-import { FiCode } from 'react-icons/fi';
+import { FiCode, FiBarChart2, FiPieChart, FiMonitor } from 'react-icons/fi';
 import { skills as skillData } from '../data/content';
 
 const ICON_MAP = {
@@ -16,8 +16,8 @@ const ICON_MAP = {
   SiReact, SiNextdotjs, SiTailwindcss, SiHtml5,
   SiNodedotjs, SiExpress, SiDjango, SiPostman, SiSocketdotio: FiCode,
   SiMongodb, SiPostgresql,
-  SiNumpy, SiPandas, SiTableau, SiPowerbi, SiScikitlearn, SiPlotly: FiCode,
-  SiGit, SiGithub, SiVercel, SiVisualstudiocode,
+  SiNumpy, SiPandas, SiTableau: FiBarChart2, SiPowerbi: FiPieChart, SiScikitlearn, SiPlotly: FiCode,
+  SiGit, SiGithub, SiVercel, SiVisualstudiocode: FiMonitor,
 };
 
 const TABS = [
